@@ -4,17 +4,6 @@
         "items": [
             {
                 "type": "TABLE",
-                "name": "CRONOGRAMA_PAGO",
-                "schema": "ARQUITECTURA",
-                "bounds": {
-                    "x": 1262.9576873779297,
-                    "y": 1389,
-                    "width": 517.9582214355469,
-                    "height": 273
-                }
-            },
-            {
-                "type": "TABLE",
                 "name": "PROYECTO_ARQUITECTO",
                 "schema": "ARQUITECTURA",
                 "bounds": {
@@ -26,32 +15,10 @@
             },
             {
                 "type": "TABLE",
-                "name": "PLANO",
-                "schema": "ARQUITECTURA",
-                "bounds": {
-                    "x": 20,
-                    "y": 941,
-                    "width": 426.9779052734375,
-                    "height": 323
-                }
-            },
-            {
-                "type": "TABLE",
-                "name": "CONTRATO",
-                "schema": "ARQUITECTURA",
-                "bounds": {
-                    "x": 1262.9576873779297,
-                    "y": 941,
-                    "width": 446.2665100097656,
-                    "height": 248
-                }
-            },
-            {
-                "type": "TABLE",
                 "name": "ARQUITECTO",
                 "schema": "ARQUITECTURA",
                 "bounds": {
-                    "x": 2009.9084014892578,
+                    "x": 600.9084014892578,
                     "y": 20,
                     "width": 426.9779052734375,
                     "height": 196
@@ -59,13 +26,24 @@
             },
             {
                 "type": "TABLE",
-                "name": "CLIENTE",
+                "name": "PROYECTO",
                 "schema": "ARQUITECTURA",
                 "bounds": {
-                    "x": 1888.9355926513672,
-                    "y": 443,
+                    "x": 1262.9576873779297,
+                    "y": 366,
                     "width": 426.9779052734375,
-                    "height": 221
+                    "height": 298
+                }
+            },
+            {
+                "type": "TABLE",
+                "name": "PLANO",
+                "schema": "ARQUITECTURA",
+                "bounds": {
+                    "x": 634.9797821044922,
+                    "y": 366,
+                    "width": 426.9779052734375,
+                    "height": 323
                 }
             },
             {
@@ -73,21 +51,43 @@
                 "name": "PERMISO",
                 "schema": "ARQUITECTURA",
                 "bounds": {
-                    "x": 646.9779052734375,
-                    "y": 941,
+                    "x": 1261.9576873779297,
+                    "y": 781,
                     "width": 414.9797821044922,
                     "height": 273
                 }
             },
             {
                 "type": "TABLE",
-                "name": "PROYECTO",
+                "name": "CLIENTE",
                 "schema": "ARQUITECTURA",
                 "bounds": {
-                    "x": 1261.9576873779297,
-                    "y": 443,
+                    "x": 1912.9355926513672,
+                    "y": 21,
                     "width": 426.9779052734375,
-                    "height": 298
+                    "height": 221
+                }
+            },
+            {
+                "type": "TABLE",
+                "name": "CRONOGRAMA_PAGO",
+                "schema": "ARQUITECTURA",
+                "bounds": {
+                    "x": 1821.9552764892578,
+                    "y": 801,
+                    "width": 517.9582214355469,
+                    "height": 273
+                }
+            },
+            {
+                "type": "TABLE",
+                "name": "CONTRATO",
+                "schema": "ARQUITECTURA",
+                "bounds": {
+                    "x": 1903.2912902832031,
+                    "y": 416,
+                    "width": 446.2665100097656,
+                    "height": 248
                 }
             },
             {

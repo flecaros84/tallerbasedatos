@@ -27,6 +27,22 @@ Oracle Database, PL/SQL, RECORD, VARRAY, cursores explícitos (con parámetros y
 
 ## 2: PROCEDIMIENTOS Y FUNCIONES 
 
+**Definición:**  
+Bloques de código PL/SQL almacenados en la base de datos que ejecutan operaciones específicas.  
+- Los **procedimientos** ejecutan acciones (no retornan valor).  
+- Las **funciones** retornan un valor y pueden usarse en consultas SQL.
+
+**Ventajas:**
+- Reutilizan código y estandarizan la lógica de negocio.  
+- Mejoran el rendimiento (al estar compilados en la BD).  
+- Reducen tráfico entre aplicación y servidor.
+
+**Desventajas:**
+- Dificultan la portabilidad (dependen del motor Oracle).  
+- Su depuración puede ser más compleja que en el lado de la aplicación.
+
+**Implementación en Proyecto:**
+
 **Paquete:** `pkg_operacion`
 
 * **Procedimiento:** `pr_mi_ficha` — genera y muestra la ficha consolidada de un proyecto.
@@ -41,6 +57,20 @@ Oracle Database, PL/SQL, RECORD, VARRAY, cursores explícitos (con parámetros y
 
 ## 3: PAQUETES
 
+**Definición:**  
+Estructuras que agrupan procedimientos, funciones, cursores y variables relacionadas bajo un mismo nombre lógico.
+
+**Ventajas:**
+- Favorecen la modularidad y organización del código.  
+- Mejoran el rendimiento (carga una sola vez en memoria).  
+- Permiten ocultar la implementación (encapsulamiento).  
+
+**Desventajas:**
+- Si se modifica una parte del *spec*, se recompila todo el paquete.  
+- Pueden aumentar la complejidad del mantenimiento si crecen demasiado.
+
+**Implementación en Proyecto:**
+
 Para la definición de los paquetes se consideró la división natural de departamentos dentro de una oficina de arquitectura:
 
 **Paquete:** `pkg_operacion` - El paquete tiene como su ambito de acción la operación regular de la oficina, es decir los proyectos en sí.
@@ -50,6 +80,20 @@ Para la definición de los paquetes se consideró la división natural de depart
 Otros posibles paquetes no desarrollados podrían ser el comercial y el de soporte.
 
 ## 4: TRIGGERS
+
+**Definición:**  
+Bloques PL/SQL que se ejecutan automáticamente ante eventos DML (INSERT, UPDATE, DELETE) o DDL sobre una tabla o vista.
+
+**Ventajas:**
+- Automatizan validaciones y auditorías sin intervención del usuario.  
+- Garantizan integridad y coherencia de datos a nivel de base de datos.
+
+**Desventajas:**
+- Pueden generar efectos colaterales difíciles de rastrear.  
+- Impactan el rendimiento si se abusan o mal diseñan.  
+- No son visibles para la aplicación (difícil detectar errores lógicos).
+
+**Implementación en Proyecto:**
 
 * `trg_log_insert_proyecto` — **AFTER INSERT** en PROYECTO; emite mensaje de auditoría.
 * `trg_validar_proyecto_contrato` — **BEFORE INSERT/UPDATE** en PROYECTO; valida existencia de contrato y coherencia de cliente.
