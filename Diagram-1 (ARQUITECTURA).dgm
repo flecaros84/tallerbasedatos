@@ -1,0 +1,158 @@
+{
+    "connectionName": "ARQUITECTURA",
+    "layout": {
+        "items": [
+            {
+                "type": "TABLE",
+                "name": "CRONOGRAMA_PAGO",
+                "schema": "ARQUITECTURA",
+                "bounds": {
+                    "x": 1262.9576873779297,
+                    "y": 1389,
+                    "width": 517.9582214355469,
+                    "height": 273
+                }
+            },
+            {
+                "type": "TABLE",
+                "name": "PROYECTO_ARQUITECTO",
+                "schema": "ARQUITECTURA",
+                "bounds": {
+                    "x": 1261.9576873779297,
+                    "y": 20,
+                    "width": 547.9507141113281,
+                    "height": 223
+                }
+            },
+            {
+                "type": "TABLE",
+                "name": "PLANO",
+                "schema": "ARQUITECTURA",
+                "bounds": {
+                    "x": 20,
+                    "y": 941,
+                    "width": 426.9779052734375,
+                    "height": 323
+                }
+            },
+            {
+                "type": "TABLE",
+                "name": "CONTRATO",
+                "schema": "ARQUITECTURA",
+                "bounds": {
+                    "x": 1262.9576873779297,
+                    "y": 941,
+                    "width": 446.2665100097656,
+                    "height": 248
+                }
+            },
+            {
+                "type": "TABLE",
+                "name": "ARQUITECTO",
+                "schema": "ARQUITECTURA",
+                "bounds": {
+                    "x": 2009.9084014892578,
+                    "y": 20,
+                    "width": 426.9779052734375,
+                    "height": 196
+                }
+            },
+            {
+                "type": "TABLE",
+                "name": "CLIENTE",
+                "schema": "ARQUITECTURA",
+                "bounds": {
+                    "x": 1888.9355926513672,
+                    "y": 443,
+                    "width": 426.9779052734375,
+                    "height": 221
+                }
+            },
+            {
+                "type": "TABLE",
+                "name": "PERMISO",
+                "schema": "ARQUITECTURA",
+                "bounds": {
+                    "x": 646.9779052734375,
+                    "y": 941,
+                    "width": 414.9797821044922,
+                    "height": 273
+                }
+            },
+            {
+                "type": "TABLE",
+                "name": "PROYECTO",
+                "schema": "ARQUITECTURA",
+                "bounds": {
+                    "x": 1261.9576873779297,
+                    "y": 443,
+                    "width": 426.9779052734375,
+                    "height": 298
+                }
+            },
+            {
+                "type": "RELATION",
+                "name": "FK_CRON_CONTRATO",
+                "sourceID": "ARQUITECTURA.CONTRATO",
+                "targetID": "ARQUITECTURA.CRONOGRAMA_PAGO",
+                "style": "solid"
+            },
+            {
+                "type": "RELATION",
+                "name": "FK_PROY_ARQ_PROY",
+                "sourceID": "ARQUITECTURA.PROYECTO",
+                "targetID": "ARQUITECTURA.PROYECTO_ARQUITECTO",
+                "style": "solid"
+            },
+            {
+                "type": "RELATION",
+                "name": "FK_PROY_ARQ_ARQ",
+                "sourceID": "ARQUITECTURA.ARQUITECTO",
+                "targetID": "ARQUITECTURA.PROYECTO_ARQUITECTO",
+                "style": "solid"
+            },
+            {
+                "type": "RELATION",
+                "name": "FK_PLANO_PROY",
+                "sourceID": "ARQUITECTURA.PROYECTO",
+                "targetID": "ARQUITECTURA.PLANO",
+                "style": "solid"
+            },
+            {
+                "type": "RELATION",
+                "name": "FK_PLANO_AUTOR",
+                "sourceID": "ARQUITECTURA.ARQUITECTO",
+                "targetID": "ARQUITECTURA.PLANO",
+                "style": "solid"
+            },
+            {
+                "type": "RELATION",
+                "name": "FK_CONTRATO_CLIENTE",
+                "sourceID": "ARQUITECTURA.CLIENTE",
+                "targetID": "ARQUITECTURA.CONTRATO",
+                "style": "solid"
+            },
+            {
+                "type": "RELATION",
+                "name": "FK_PERMISO_PROY",
+                "sourceID": "ARQUITECTURA.PROYECTO",
+                "targetID": "ARQUITECTURA.PERMISO",
+                "style": "solid"
+            },
+            {
+                "type": "RELATION",
+                "name": "FK_PROYECTO_CLIENTE",
+                "sourceID": "ARQUITECTURA.CLIENTE",
+                "targetID": "ARQUITECTURA.PROYECTO",
+                "style": "solid"
+            },
+            {
+                "type": "RELATION",
+                "name": "FK_PROYECTO_CONTRATO",
+                "sourceID": "ARQUITECTURA.CONTRATO",
+                "targetID": "ARQUITECTURA.PROYECTO",
+                "style": "solid"
+            }
+        ]
+    }
+}
